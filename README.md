@@ -2,7 +2,7 @@
 
 神绊MAA 是 Windows 上用于 MuMu《神绊的导师X》的独立助手。支持 Raid 援助与自发、副本 ×4、关卡跳过、猜谜查题和本地看板。
 
-[下载最新版本](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases/latest) · [使用指南](docs/usage.md) · [第三方组件与致谢](THIRD-PARTY.md) · [隐私与诊断](docs/privacy.md) · [反馈问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)
+[下载最新版本](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases/latest) · [使用指南](docs/usage.md) · [Bark 配置教程](docs/bark.md) · [第三方组件与致谢](THIRD-PARTY.md) · [隐私与诊断](docs/privacy.md) · [反馈问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)
 
 ## 安装与首次连接
 
