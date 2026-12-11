@@ -4,7 +4,7 @@
 
 ## 本机数据
 
-助手通过用户配置的 ADB 读取 MuMu 截图并执行所选任务。OCR 在本机运行。设置、看板数据库、恢复路线和运行日志默认存放于 `%LOCALAPPDATA%\MaaGabuHandyControls`。Bark Key 由 Windows 当前用户的加密机制保存。
+助手通过用户配置的 ADB 读取 MuMu 截图并执行所选任务。OCR 在本机运行。设置、看板数据库、恢复路线和运行日志默认存放于 `%LOCALAPPDATA%\CraveSagaMAA`。Bark Key 由 Windows 当前用户的加密机制保存。首次启动改名后的版本时会迁移旧数据。
 
 本地日志可能包含模拟器地址、文件路径、库存或错误文本。在 GitHub 反馈时请分享脱敏诊断包，截图需先遮盖账号、ID、余额和连接信息。
 
@@ -20,4 +20,4 @@
 
 打开「日志 → 导出诊断包」。ZIP 包含程序及系统版本、UTC 时间、任务和故障码、源码位置、页面识别情况及 OCR 置信度。会话和任务编号在每个导出包内重新生成。原始日志、自由文本、游戏截图、OCR 原文、ADB 地址、账号、库存、Bark Key、数据库和路线文件留在本机。
 
-导出结果由用户决定是否发送。反馈时同时说明大致时间和复现步骤。 [反馈问题](https://github.com/JinShi69/MaaGabu-Downloads/issues/new)
+导出结果由用户决定是否发送。反馈时同时说明大致时间和复现步骤。 [反馈问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)

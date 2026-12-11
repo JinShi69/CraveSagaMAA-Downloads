@@ -26,7 +26,7 @@
 
 ## 更新与回退
 
-在「设置 → 检查更新」下载新版，程序会校验 SHA-256。结束当前任务后，将新版解压到独立目录运行。本地配置、看板和日志位于 `%LOCALAPPDATA%\MaaGabuHandyControls`。要回退，可关闭新版并从旧版本目录启动。 [发行记录](https://github.com/JinShi69/MaaGabu-Downloads/releases)
+在「设置 → 检查更新」下载新版，程序会校验 SHA-256。结束当前任务后，将新版解压到独立目录运行。本地配置、看板和日志位于 `%LOCALAPPDATA%\CraveSagaMAA`。要回退，可关闭新版并从旧版本目录启动。 [发行记录](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases)
 
 ## 常见排障
 
@@ -38,4 +38,4 @@
 | Bark 没收到 | 先用设置页的测试按钮确认手机能收到。手动停止任务时保持静默。 |
 | 更新失败 | 核对 GitHub 下载是否可达，亦可到发行页手动下载并比对 SHA-256。 |
 
-反馈请提供软件版本、任务模式、发生时间和复现步骤。可选附上脱敏诊断包。 [提交问题](https://github.com/JinShi69/MaaGabu-Downloads/issues/new)
+反馈请提供软件版本、任务模式、发生时间和复现步骤。可选附上脱敏诊断包。 [提交问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)

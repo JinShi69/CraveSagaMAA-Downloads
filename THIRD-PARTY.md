@@ -1,6 +1,6 @@
 # 第三方组件与致谢
 
-本文记录神绊MAA 0.5.1 中的组件、资料来源和参考项目。随包许可证位于 `MaaGabu-handycontrols/licenses/`。OCR 资源声明位于 `MaaGabu-handycontrols/Backend/_internal/resource/model/`。
+本文记录神绊MAA 0.5.2 中的组件、资料来源和参考项目。随包许可证位于 `CraveSagaMAA/licenses/`。OCR 资源声明位于 `CraveSagaMAA/Backend/_internal/resource/model/`。
 
 ## 随便携包分发的组件
 
@@ -27,7 +27,7 @@ MaaFw 和 NumPy 等上游构件也带有底层运行库。便携包中可见 ONN
 | MuMuPlayer 与 ADB | 用户在 MuMu 运行游戏，助手调用用户本机的 ADB 连接指定实例。 | [MuMu ADB 文档](https://www.mumuplayer.com/help/win/developers-essentials-manual.html) · [Android Debug Bridge](https://developer.android.com/tools/adb) |
 | Cravecord Wiki | 猜谜取用 Wiki 公开题库，在本机缓存、查找题目和匹配选项。感谢题目维护者。 | [中文题库](https://cravecord.wiki/quiz/?lang=zh) · [公开题库接口](https://api.cravecord.wiki/api/quizzes) |
 | Bark / Finb | 用户启用后，调用 Bark 的 HTTPS 接口发送任务通知。 | [Bark 项目](https://github.com/Finb/Bark) · [推送接口说明](https://github.com/Finb/Bark/blob/master/docs/tutorial.md) |
-| GitHub Releases | 托管发行包、校验文件、版本记录与更新清单。 | [神绊MAA 发行页](https://github.com/JinShi69/MaaGabu-Downloads/releases) |
+| GitHub Releases | 托管发行包、校验文件、版本记录与更新清单。 | [神绊MAA 发行页](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases) |
 
 ## 界面与流程参考
 
@@ -35,4 +35,4 @@ MaaFw 和 NumPy 等上游构件也带有底层运行库。便携包中可见 ONN
 - 早期 Raid 判定移植时参考了《葛卜出击》的历史脚本。此处按应用名称致谢，原作者和可公开访问的来源待核实。
 - 《神绊的导师X》的游戏名称、画面和角色归相应权利人。神绊MAA 由独立维护者发布。
 
-如发现来源、许可位置或组件版本有误，可以提供上游链接帮助补正。 [反馈出处](https://github.com/JinShi69/MaaGabu-Downloads/issues/new)
+如发现来源、许可位置或组件版本有误，可以提供上游链接帮助补正。 [反馈出处](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)

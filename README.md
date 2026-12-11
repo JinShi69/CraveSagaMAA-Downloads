@@ -1,13 +1,13 @@
-# 神绊MAA
+# 神绊MAA · Crave Saga MAA
 
 神绊MAA 是 Windows 上用于 MuMu《神绊的导师X》的独立助手。支持 Raid 援助与自发、副本 ×4、关卡跳过、猜谜查题和本地看板。
 
-[下载最新版本](https://github.com/JinShi69/MaaGabu-Downloads/releases/latest) · [使用指南](docs/usage.md) · [第三方组件与致谢](THIRD-PARTY.md) · [隐私与诊断](docs/privacy.md) · [反馈问题](https://github.com/JinShi69/MaaGabu-Downloads/issues/new)
+[下载最新版本](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases/latest) · [使用指南](docs/usage.md) · [第三方组件与致谢](THIRD-PARTY.md) · [隐私与诊断](docs/privacy.md) · [反馈问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)
 
 ## 安装与首次连接
 
 1. 安装 [.NET 8 Desktop Runtime（Windows x64）](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)。
-2. 在发行页的 **Assets** 下载 `MaaGabu-<版本>-win64.zip`，完整解压后启动 `MaaGabu.Handy.exe`。保留旁边的 `Backend` 文件夹。
+2. 在发行页的 **Assets** 下载 `CraveSagaMAA-<版本>-win64.zip`，完整解压后启动 `CraveSagaMAA.Handy.exe`。保留旁边的 `Backend` 文件夹。
 3. 在 MuMu 中运行游戏并保持竖屏。进入助手的「设置」，选择 MuMu 的 `adb.exe`，填写当前实例的 ADB 地址，再点「测试连接」。
 4. 在「任务」选择模式和资源用量，按使用指南打开相应游戏页面，再点「开始任务」。
 
@@ -25,13 +25,13 @@
 
 ## 更新与校验
 
-从 0.5.1 起，可在「设置 → 检查更新」下载后续版本。0.5.0 及更早版本请从发行页手动下载一次。结束任务后将新版本解压到单独的目录，保留旧目录可供回退。
+0.5.1 及更早版本请从发行页手动下载 0.5.2。退出旧版后启动新版，设置、看板和日志会迁移到新数据目录。此后可在「设置 → 检查更新」下载后续版本。结束任务后将新版本解压到单独的目录，保留旧目录可供回退。
 
-程序会在下载后核对 SHA-256。通过浏览器下载的 ZIP 可用 PowerShell 的 `Get-FileHash -Algorithm SHA256` 计算哈希，与同版本的 `.sha256` 附件比对。 [查看发行记录](https://github.com/JinShi69/MaaGabu-Downloads/releases)
+程序会在下载后核对 SHA-256。通过浏览器下载的 ZIP 可用 PowerShell 的 `Get-FileHash -Algorithm SHA256` 计算哈希，与同版本的 `.sha256` 附件比对。 [查看发行记录](https://github.com/JinShi69/CraveSagaMAA-Downloads/releases)
 
 ## 排障反馈
 
-提交问题时请写明软件版本、MuMu 实例情况、任务模式、故障时间和复现步骤。优先从「日志 → 导出诊断包」获取可分享的排障信息。分享截图前请遮盖账号、游戏 ID 和余额。 [提交问题](https://github.com/JinShi69/MaaGabu-Downloads/issues/new)
+提交问题时请写明软件版本、MuMu 实例情况、任务模式、故障时间和复现步骤。优先从「日志 → 导出诊断包」获取可分享的排障信息。分享截图前请遮盖账号、游戏 ID 和余额。 [提交问题](https://github.com/JinShi69/CraveSagaMAA-Downloads/issues/new)
 
 ## 致谢
 
